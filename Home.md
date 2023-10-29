@@ -17,15 +17,18 @@ In this repository you can find:
 The snakemake pipeline requires at least two files: a) the `.snakefile`, containing all the rules that will be run; b) the `configfile.yaml` file, in which the user can define and customize all the parameters for the different pipeline steps. <br>
 Hereafter, the running commands for DNA-mapping and ChIP-seq peak calling will be described for both single and paired-end data.
 
+<br>
 
 --------------------
 
-<br>
+**Table of contents**
 
-toc
-
-
-<br>
+1. [Installation and dependencies](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/1.-Installation-and-dependencies)
+2. [DNA mapping](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/2.-DNA‐mapping)
+3. [CRAM-to-BAM conversion](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/3.-CRAM-to-BAM-conversion)
+4. [ChIP-seq peak calling](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/4.-ChIP-seq-peak-calling)
+5. [Troubleshooting](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/5.-Troubleshooting)
+6. [Pipeline info](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/6.-Pipeline-info)
 
 --------------------
 
