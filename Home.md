@@ -10,6 +10,7 @@ In this repository you can find:
 
 <br>
 **Pipeline essentials**
+
 The snakemake pipeline requires at least two files: a) the `.snakefile`, containing all the rules that will be run; b) the `configfile.yaml` file, in which the user can define and customize all the parameters for the different pipeline steps. <br>
 Hereafter, the running commands for DNA-mapping and ChIP-seq peak calling will be described for both single and paired-end data.
 
