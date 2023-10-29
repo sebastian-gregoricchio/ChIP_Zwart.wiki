@@ -10,6 +10,8 @@ In this repository you can find:
 
 <br>
 
+<br>
+
 **Pipeline essentials**
 
 The snakemake pipeline requires at least two files: a) the `.snakefile`, containing all the rules that will be run; b) the `configfile.yaml` file, in which the user can define and customize all the parameters for the different pipeline steps. <br>
