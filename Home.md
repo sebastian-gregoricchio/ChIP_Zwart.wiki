@@ -7,6 +7,13 @@ In this repository you can find:
 * _**resources**_ directory: here are collected example files (e.g. `peakCalling_sampleConfig_example.txt`), the workflow diagrams and the wz-number renaming script from Joe.
 * _**workflow**_ directory: includes all the .snakefile files of the different pipelines.
 
+
+<br>
+**Pipeline essentials**
+The snakemake pipeline requires at least two files: a) the `.snakefile`, containing all the rules that will be run; b) the `configfile.yaml` file, in which the user can define and customize all the parameters for the different pipeline steps. <br>
+Hereafter, the running commands for DNA-mapping and ChIP-seq peak calling will be described for both single and paired-end data.
+
+
 --------------------
 
 <br>
