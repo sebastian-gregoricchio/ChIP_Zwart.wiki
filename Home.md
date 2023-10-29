@@ -24,7 +24,7 @@ Hereafter, the running commands for DNA-mapping and ChIP-seq peak calling will b
 **Table of contents**
 
 1. [Installation and dependencies](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/1.-Installation-and-dependencies)
-2. [DNA mapping](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/2.-DNA‐mapping)
+2. [DNA-mapping](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/2.-DNA‐mapping)
 3. [CRAM-to-BAM conversion](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/3.-CRAM%E2%80%90to%E2%80%90BAM-conversion)
 4. [ChIP-seq peak calling](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/4.-ChIP%E2%80%90seq-peak-calling)
 5. [Troubleshooting](https://github.com/sebastian-gregoricchio/ChIP_Zwart/wiki/5.-Troubleshooting)
